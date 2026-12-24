@@ -1,8 +1,8 @@
 # YuriUI App Maker v1.0
 
-Отдельная утилита для создания `.ypkg` приложений (PyQt6 `app.py` и HTML5 `code.ycide`) под **YuriUI V3**.
+Utility for making apps for YuriUI.
 
-## Запуск
+## Launch
 ```bash
 python creator.py
 ```
